@@ -88,7 +88,7 @@ test('exports and re-imports a vCard', async ({ page }, testInfo) => {
   const downloadPromise = page.waitForEvent('download')
   await page.getByRole('button', { name: 'Export' }).click()
   const download = await downloadPromise
-  expect(download.suggestedFilename()).toMatch(/^clist-\d{4}-\d{2}-\d{2}\.vcf$/)
+  expect(download.suggestedFilename()).toMatch(/^clientlist-\d{4}-\d{2}-\d{2}\.vcf$/)
   const file = testInfo.outputPath('contacts.vcf')
   await download.saveAs(file)
   const text = await readFile(file, 'utf8')

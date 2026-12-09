@@ -36,7 +36,7 @@ export function App() {
   }, [])
 
   const { contacts, state, add, update, toggleFavourite, remove, restore, importDrafts } = useContacts((count) =>
-    say(`Imported ${count} contact${count === 1 ? '' : 's'} from the previous version of clist.`),
+    say(`Imported ${count} contact${count === 1 ? '' : 's'} from the previous version of this app.`),
   )
 
   const visible = useMemo(
@@ -86,7 +86,7 @@ export function App() {
 
   const onExport = () => {
     const stamp = new Date().toISOString().slice(0, 10)
-    downloadText(`clist-${stamp}.vcf`, toVCard(contacts), 'text/vcard')
+    downloadText(`clientlist-${stamp}.vcf`, toVCard(contacts), 'text/vcard')
     say(`Exported ${contacts.length} contact${contacts.length === 1 ? '' : 's'} as vCard.`)
   }
 
@@ -120,9 +120,9 @@ export function App() {
       </a>
       <header className="topbar">
         <div className="topbar__inner">
-          <a className="brand" href="/" aria-label="clist home">
+          <a className="brand" href="/" aria-label="ClientList home">
             <img src="/favicon.svg" alt="" width="28" height="28" />
-            <span>clist</span>
+            <span>ClientList</span>
           </a>
           <div className="topbar__actions">
             <InstallButton />
@@ -210,7 +210,7 @@ export function App() {
               <span>A</span><span>G</span><span>K</span>
             </div>
             <h2 id="empty-title">No contacts yet</h2>
-            <p>Add someone, import a vCard (.vcf) from your phone, or try clist with example contacts.</p>
+            <p>Add someone, import a vCard (.vcf) from your phone, or try ClientList with example contacts.</p>
             <div className="empty__actions">
               <button type="button" className="btn btn--primary" onClick={() => setEditing('new')}>
                 <Icon name="plus" size={18} /> Add a contact
@@ -260,7 +260,7 @@ export function App() {
 
       <footer className="footer">
         <p>
-          Stored only in this browser · Works offline · <a href="https://github.com/leoelicos/clist">Source on GitHub</a>
+          Stored only in this browser · Works offline · <a href="https://github.com/leoelicos/clientlist">Source on GitHub</a>
         </p>
         <p className="footer__keys">
           Shortcuts: <kbd>/</kbd> search, <kbd>n</kbd> new contact

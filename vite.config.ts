@@ -3,7 +3,7 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 
-// clist uses ports 6300-6399 so it never collides with another project.
+// ClientList uses ports 6300-6399 so it never collides with another project.
 const DEV_PORT = 6310
 
 export default defineConfig({
@@ -15,8 +15,8 @@ export default defineConfig({
       injectRegister: 'auto',
       includeAssets: ['favicon.svg', 'icons/apple-touch-icon.png'],
       manifest: {
-        name: 'clist — contacts',
-        short_name: 'clist',
+        name: 'ClientList — contacts',
+        short_name: 'ClientList',
         description: 'An offline-first contact list. Contacts stay on this device.',
         theme_color: '#0b1220',
         background_color: '#0b1220',

@@ -1,6 +1,6 @@
 import { defineConfig, devices } from '@playwright/test'
 
-// clist owns ports 6300-6399. Override with E2E_PORT if needed.
+// ClientList owns ports 6300-6399. Override with E2E_PORT if needed.
 const PORT = Number(process.env.E2E_PORT ?? 6388)
 
 export default defineConfig({
