@@ -1,23 +1,52 @@
 {
-  "name": "mini-project-main",
-  "version": "1.0.0",
-  "description": "",
-  "main": "server.js",
-  "scripts": {
-    "start:dev": "concurrently \"cd server && npm start\" \"cd client && npm run dev\"",
-    "start": "npm run build && npm run server",
-    "server": "cd server && npm start",
-    "build": "cd client && npm run build",
-    "install": "concurrently \"cd server && npm install\" \"cd client && npm install\"",
-    "client": "cd client && npm start"
+  "name": "clist",
+  "private": true,
+  "version": "2.0.0",
+  "description": "clist is an offline-first contact list. Contacts stay in this browser, work without a network, and export as vCard.",
+  "type": "module",
+  "author": "Leo Wong <leoelicos@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leoelicos/clist.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "lint": "oxlint --deny-warnings",
+    "typecheck": "tsc -b --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "check": "npm run lint && npm run typecheck && npm run test && npm run build",
+    "screenshots": "SCREENSHOTS=1 playwright test e2e/screenshots.spec.ts --workers=1"
+  },
   "dependencies": {
-    "express": "^4.17.1"
+    "@fontsource-variable/inter": "^5.3.0",
+    "idb": "^8.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "concurrently": "^5.2.0"
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.1",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.13",
+    "@types/node": "^24.19.4",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "fake-indexeddb": "^6.2.8",
+    "jsdom": "^31.0.1",
+    "oxlint": "^1.96.0",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.0",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2",
+    "workbox-window": "^7.4.1"
   }
 }
