@@ -1,13 +1,13 @@
 {
-  "name": "clist",
+  "name": "clientlist",
   "private": true,
   "version": "2.0.0",
-  "description": "clist is an offline-first contact list. Contacts stay in this browser, work without a network, and export as vCard.",
+  "description": "ClientList is an offline-first contact list. Contacts stay in this browser, work without a network, and export as vCard.",
   "type": "module",
   "author": "Leo Wong <leoelicos@gmail.com>",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/leoelicos/clist.git"
+    "url": "git+https://github.com/leoelicos/clientlist.git"
   },
   "engines": {
     "node": ">=22"

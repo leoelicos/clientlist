@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>clist — offline contact list</title>
-    <meta name="description" content="clist is a private, offline-first contact list. Contacts stay in your browser and export as vCard." />
+    <title>ClientList — offline contact list</title>
+    <meta name="description" content="ClientList is a private, offline-first contact list. Contacts stay in your browser and export as vCard." />
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f7fb" />
     <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220" />
     <meta name="color-scheme" content="light dark" />
@@ -12,14 +12,14 @@
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
     <script>
       try {
-        var t = localStorage.getItem('clist:theme')
+        var t = localStorage.getItem('clientlist:theme') || localStorage.getItem('clist:theme')
         if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t)
       } catch (e) {}
     </script>
   </head>
   <body>
     <div id="root"></div>
-    <noscript><p style="padding:1rem">clist needs JavaScript to store contacts in your browser.</p></noscript>
+    <noscript><p style="padding:1rem">ClientList needs JavaScript to store contacts in your browser.</p></noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

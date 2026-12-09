@@ -23,6 +23,6 @@ test('ships an installable manifest', async ({ request }) => {
   const res = await request.get('/manifest.webmanifest')
   expect(res.ok()).toBe(true)
   const manifest = await res.json()
-  expect(manifest).toMatchObject({ short_name: 'clist', display: 'standalone', start_url: '/' })
+  expect(manifest).toMatchObject({ short_name: 'ClientList', display: 'standalone', start_url: '/' })
   expect(manifest.icons.some((i: { purpose?: string }) => i.purpose === 'maskable')).toBe(true)
 })

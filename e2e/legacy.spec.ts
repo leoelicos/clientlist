@@ -22,7 +22,7 @@ test('imports contacts saved by the 2023 version once', async ({ page }) => {
   await page.goto('/')
   const card = page.getByRole('article', { name: 'Old Friend' })
   await expect(card).toBeVisible()
-  await expect(page.getByRole('status')).toContainText('Imported 1 contact from the previous version of clist.')
+  await expect(page.getByRole('status')).toContainText('Imported 1 contact from the previous version of this app.')
   await card.getByRole('button', { name: /^Delete/ }).click()
   await expect(page.getByRole('status')).toContainText('Deleted Old Friend.')
   await page.reload()

@@ -1,8 +1,8 @@
-# clist
+# ClientList
 
 A private, offline-first contact list. Contacts live in your browser (IndexedDB), never on a server, and export or import as vCard.
 
-**Live:** https://clist-leoelicos.vercel.app 
+**Live:** https://clientlist-leoelicos-projects.vercel.app 
 
 ## Features
 

@@ -86,7 +86,7 @@ async function legacyExists(): Promise<boolean> {
 }
 
 /**
- * One-time import of contacts saved by the 2021-2023 clist (IndexedDB "contact").
+ * One-time import of contacts saved by the 2021-2023 version (IndexedDB "contact").
  * The old database is left untouched. Returns how many contacts were imported.
  */
 export async function migrateLegacy(now = Date.now()): Promise<number> {
